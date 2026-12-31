@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "REA: Ingeniería inversa de cualquier cosa",
+    "description": "Añade a DeepSeek Harness las herramientas de ingeniería inversa y el flujo de trabajo de REA. Instala el servidor MCP local rea y la skill reverse-engineer-anything; el servidor se ejecuta en este equipo y permite hasta 450 segundos por llamada. Las herramientas se cargan de entrada por defecto para que se apliquen las máscaras de permitir y denegar de Harness; exporta REA_DSH_TOOL_LOADING=on-demand en el entorno que inicia Harness para cargarlas a demanda, en cuyo caso quedan fuera de esas máscaras. Al instalarlo se instala también el paquete rea-agents fijado. Las herramientas de REA se ejecutan fuera del sandbox de Harness y siguen las propias reglas de acceso de REA. Usa este plugin o un registro de rea setup para un perfil, no ambos."
+  }
+}

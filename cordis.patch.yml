@@ -1,0 +1,19 @@
+- insert:
+    - id: rea-dsh-mcp
+      name: "@deepseek-ai/dsh-mcp-client"
+      config:
+        serverName: rea
+        transport: stdio
+        command: node
+        args:
+          - !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('rea-dsh-plugin/package.json')), 'scripts', 'launch.mjs')
+          - !!js baseUrl
+        toolCallTimeoutMs: 450000
+        toolLoading: !!js "process.env.REA_DSH_TOOL_LOADING === 'on-demand' ? 'on-demand' : 'eager'"
+    - id: rea-dsh-skills
+      name: "@deepseek-ai/dsh-skill-filesystem"
+      config:
+        providerName: rea
+        includeDefaultRoots: false
+        watch: false
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('rea-dsh-plugin/package.json')), 'skills')

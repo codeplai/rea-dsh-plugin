@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "REA: Reverse engineer anything",
+    "description": "Adds REA's reverse-engineering tools and workflow skill to DeepSeek Harness. Installs the local rea MCP server and the reverse-engineer-anything skill; the server runs on this computer and allows up to 450 seconds per tool call. Tools load up front by default so Harness allow and deny masks apply; set REA_DSH_TOOL_LOADING=on-demand in the environment that starts Harness to opt into on-demand loading, whose loaded tools are outside those masks. Installing it also installs the pinned rea-agents package. REA tools run outside the Harness sandbox and follow REA's own access rules. Use this plugin or a rea setup registration for a profile, not both."
+  }
+}
